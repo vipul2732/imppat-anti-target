@@ -1,5 +1,8 @@
 # IMPPAT anti-target chemical-space coverage
 
+Cite this article
+Yadav, M., Kumar, V. Anti-target chemical-space coverage of Indian medicinal plant phytochemicals. Mol Divers 31, 39 (2027). https://doi.org/10.1007/s11030-026-11806-w
+
 Code, input tables, and result tables for the analysis of how Indian medicinal-plant phytochemicals in IMPPAT overlap the measured chemical space of hERG, CYP enzymes, and PXR.
 
 ## Run
